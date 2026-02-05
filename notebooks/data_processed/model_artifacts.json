@@ -1,0 +1,6 @@
+{
+  "forecast_file": "data_processed/forecast_daily.csv",
+  "stations_clusters": "data_processed/station_clusters.csv",
+  "classifier_model": "models/rf_member_classifier.pkl",
+  "scaler": "models/classifier_scaler.pkl"
+}
